@@ -26,7 +26,7 @@ Interactive Power BI dashboard analysing video game sales by genre and region, q
 
 ### 🏭 Deloitte Australia Data Analytics Job Simulation
 Tableau dashboard and Excel analysis of machine telemetry data. Found one device (seiko 480) logged 480 of 1,030 unhealthy minutes, all on the LaserWelder, and classified 37 records as Fair, Unfair or Highly Discriminative.
-🔗 [View repo] [add link]
+
 
 ---
 
