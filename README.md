@@ -9,7 +9,6 @@
 - 📊 Turn raw data into clear dashboards and reports using **Power BI, Tableau, Python and SQL**
 - 🔍 Work with stakeholders to understand requirements and deliver actionable business insights
 - ☁️ Build cloud data pipelines and analytics on **Azure and AWS**
-- 📱 Develop mobile apps with **React Native, TypeScript and Firebase**
 
 ---
 
