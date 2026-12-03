@@ -22,9 +22,7 @@ Incremental pipeline loading Spotify data from Azure SQL Database to ADLS Gen2 w
 Interactive Power BI dashboard analysing video game sales by genre and region, querying AWS S3 data through Amazon Athena over ODBC, cleaned in Power Query, with bookmarks, slicers and radar charts.
 🔗 [View repo](https://github.com/lavanya6143/-Global-Video-Game-Sales-Analysis-Cloud-Integrated-BI-Solution-)
 
-### 📱 PhotoAid2: Community Photography Assistance App
-Cross-platform mobile app connecting help seekers with nearby volunteer photographers: GPS-based request discovery, phone OTP and identity verification, real-time chat, a Helper Trust Score and ratings. Built with React Native (Expo), TypeScript, Firebase and Jest across 5 Agile sprints, and shipped as an Android APK.
-🔗 [View repo] [add link]
+
 
 ### 🏭 Deloitte Australia Data Analytics Job Simulation
 Tableau dashboard and Excel analysis of machine telemetry data. Found one device (seiko 480) logged 480 of 1,030 unhealthy minutes, all on the LaserWelder, and classified 37 records as Fair, Unfair or Highly Discriminative.
