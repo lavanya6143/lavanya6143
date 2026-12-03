@@ -60,10 +60,10 @@ Tableau dashboard and Excel analysis of machine telemetry data. Found one device
 
 ## 📬 Let's Connect
 💼 [LinkedIn](https://www.linkedin.com/in/lavanya-m-g-974936212/)
-📧 Email: [add your email]
-🌐 Portfolio: [add link once your Carrd site is live]
-
+📧 Email: lavanya6143@gmail.com
+🌐 Portfolio: 
 ---
 
+
 ## ⚡ Fun Fact
-[Write one line in your own voice, for example: "I turn messy data into dashboards, and I also build the apps that collect it."]
+Data analyst by day, app builder by habit! I turn messy data into dashboards that people can actually use, and I've also built a mobile app from scratch with trust scores, real-time chat and identity checks. Whether it's Power BI, SQL, Azure or React Native, I like turning confusing problems into things that work, and I'm always learning the next tool.
