@@ -48,7 +48,7 @@ Tableau dashboard and Excel analysis of machine telemetry data. Found one device
 ---
 
 ## 🏆 Certifications & Awards
-- # Griffith Academic Excellence Award, 2026 (GPA 6.0+, top 5% of students)
+- **Griffith Academic Excellence Award, 2026 (GPA 6.0+, top 5% of students)**
 - Deloitte Australia Data Analytics Job Simulation (Forage), 2026
 - Python, Great Learning, 2022
 
